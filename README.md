@@ -1,3 +1,7 @@
+> **Archived.** CVForge is being developed into [CareerForge](https://careerforge.app), a
+> commercial product. This repo stays up for reference and the
+> [web app](https://ianheinrich.github.io/CVForge/) still works, but it won't get updates.
+
 <div align="center">
 
 <img src="docs/images/logo.png" alt="" width="104">
